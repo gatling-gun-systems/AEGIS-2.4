@@ -1,4 +1,4 @@
-# AEGIS-2.4 — Passive 2.4 GHz RF Jamming & Wi-Fi Attack Detection Node
+# AEGIS-2.4 - Passive 2.4 GHz RF Jamming & Wi-Fi Attack Detection Node
 
 A low-cost, 100% passive dual-layer wireless intrusion and jamming detector built on an **ESP32-S3** and **nRF24L01+ PA/LNA**, featuring a live web-based **PPI Radar Dashboard** with real-time channel switching.
 
@@ -29,6 +29,6 @@ A low-cost, 100% passive dual-layer wireless intrusion and jamming detector buil
 2. Connect to the hotspot **`AEGIS-2.4`** (password: **`diu12345`**).
 3. Open **`http://192.168.4.1`** in any browser (or append **`#demo`** for offline UI preview).
 
-## Team — CSE-317 (Fall 2026), Daffodil International University
+## Team - CSE-317 (Fall 2026), Daffodil International University
 * **Member 1:** [Name] (`[Student ID]`)
 * **Member 2:** [Name] (`[Student ID]`)
