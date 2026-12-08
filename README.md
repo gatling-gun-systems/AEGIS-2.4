@@ -29,6 +29,3 @@ A low-cost, 100% passive dual-layer wireless intrusion and jamming detector buil
 2. Connect to the hotspot **`AEGIS-2.4`** (password: **`diu12345`**).
 3. Open **`http://192.168.4.1`** in any browser (or append **`#demo`** for offline UI preview).
 
-## Team - CSE-317 (Fall 2026), Daffodil International University
-* **Member 1:** [Name] (`[Student ID]`)
-* **Member 2:** [Name] (`[Student ID]`)
