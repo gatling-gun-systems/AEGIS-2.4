@@ -3,7 +3,7 @@
 A low-cost, 100% passive dual-layer wireless intrusion and jamming detector built on an **ESP32-S3** and **nRF24L01+ PA/LNA**, featuring a live web-based **PPI Radar Dashboard** with real-time channel switching.
 
 ## Demo Video & Presentation
-* **YouTube Demonstration:** [Watch on YouTube](https://youtu.be/YOUR_VIDEO_ID)
+* **YouTube Demonstration:** [Watch on YouTube](https://www.youtube.com/watch?v=QJavKXaIKbk)
 * **Presentation Slides:** [`presentation/AEGIS-2.4_CSE317.pptx`](presentation/AEGIS-2.4_CSE317.pptx)
 
 ## Key Features
